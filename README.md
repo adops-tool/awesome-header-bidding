@@ -199,8 +199,6 @@
 
 ![github](image/alg_R.png) [Epom Prebid Mobile demo apps](https://github.com/epom/epom-prebid-mobile-demo) - Reference iOS and Android apps selling in-app inventory through Epom Ad Server with Prebid Mobile.
 
-![github](image/alg_R.png) [NZME react-native-ad-manager](https://github.com/NZME/react-native-ad-manager) - Actively maintained React Native bridge to the Google Ad Manager mobile SDKs for banner, interstitial, and custom targeting.
-
 ![github](image/alg_R.png) [Google Mobile Ads Android Examples](https://github.com/googleads/googleads-mobile-android-examples) - Official Android sample apps for Google Mobile Ads and Ad Manager SDK integrations, including mediation and bidding paths.
 
 ![github](image/alg_R.png) [Google Mobile Ads iOS Examples](https://github.com/googleads/googleads-mobile-ios-examples) - Official iOS sample apps demonstrating Google Mobile Ads and Ad Manager SDK placement, targeting, and mediation.
